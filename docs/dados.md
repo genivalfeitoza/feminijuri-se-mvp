@@ -1,0 +1,23 @@
+# Dados públicos do FeminiJúri-SE
+
+Fonte de origem: [jurisprudência do Tribunal de Justiça de Sergipe](https://www.tjse.jus.br/tjnet/jurisprudencia/). O congelamento da consolidação F139–F142 é de **5 de dezembro de 2026**. A janela é definida pela publicação do acórdão, de 2020 até agosto de 2026.
+
+## Arquivos
+
+| Arquivo | Grão público | Linhas | Total de acórdãos |
+|---|---|---:|---:|
+| [publicacoes_anuais.csv](../data/publicacoes_anuais.csv) | Ano da publicação × modalidade preliminar | 14 | 315 |
+| [distribuicao_territorial.csv](../data/distribuicao_territorial.csv) | Município divulgado ou faixa territorial agregada | 20 | 315 |
+| [qualidade_evidencia.csv](../data/qualidade_evidencia.csv) | Classe da evidência territorial | 11 | 315 |
+
+Os CSVs usam UTF‑8 e vírgula como separador. Cada tabela é uma visão do mesmo conjunto. O notebook verifica o [manifesto SHA‑256](../data/manifesto.json) antes da análise.
+
+## Regras da edição pública
+
+- Os 18 municípios com pelo menos cinco acórdãos atribuídos são divulgados individualmente no total do período. Os outros 36 municípios com atribuições somam 70 acórdãos e formam um único grupo.
+- Os três acórdãos sem atribuição municipal sergipana são preservados em uma faixa própria. A consolidação registrou dois sem identificação e um fora de Sergipe.
+- As tabelas não disponibilizam relações entre município e caso, desagregação municipal por modalidade, datas individuais, identificadores ou links de julgados.
+- A unidade de contagem é o acórdão. A publicação pode ocorrer em data distinta da do fato, e a procedência judicial pode ser evidência indireta de localização. As modalidades são classificações preliminares da pesquisa.
+- Os números históricos de aproximadamente 398 mil registros e 186 mil no recorte temporal contextualizam o projeto. A análise pública é reproduzível sobre os 315 acórdãos representados nas tabelas agregadas. Os registros dos estágios anteriores permanecem fora da edição pública.
+
+Os agregados são disponibilizados para esta entrega acadêmica. A documentação não atribui licença de redistribuição ao acervo ou aos documentos judiciais de origem.

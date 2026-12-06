@@ -8,7 +8,7 @@
 
 ## Acesso rápido
 
-- [Abrir o painel público no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTY1ZTczYmYtMmQxZi00Njc0LTk4NWEtMmRkNmQ0OTQ5OGE3IiwidCI6IjFiYTk1NTkzLTIzZDctNGJhYS1hMWQ2LTNjNWMwMDZlMWQ4NSJ9)
+- [Abrir o Panorama territorial no Power BI](https://app.powerbi.com/groups/me/reports/b4209963-bfbe-4e28-901d-c3d5c8556703/79dea761c6cc1ee37983?experience=power-bi) (requer login e permissão de acesso)
 - [Executar a versão versionada do GitHub no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Ler o notebook no GitHub](notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Consultar as fontes, o grão e as regras de divulgação](docs/dados.md)
@@ -43,4 +43,4 @@ No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju,
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O painel público apresenta a distribuição territorial agregada. A edição pública reúne contagens municipais pequenas e utiliza apenas as tabelas necessárias à reprodução do MVP. O relatório interno tem escopo e permissões próprios.
+O repositório público reúne contagens municipais pequenas e utiliza as tabelas necessárias à reprodução do MVP. O relatório completo no Power BI tem acesso restrito a usuários autorizados.

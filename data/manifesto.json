@@ -1,0 +1,9 @@
+{
+  "versao": "F139–F142 — 05/12/2026",
+  "recorte": "Publicações de 2020 a agosto de 2026",
+  "sha256": {
+    "distribuicao_territorial.csv": "d415884bbf0644efd0bbc81c8e84a5fb4f576ce933d728ebcc475de5e44beea0",
+    "publicacoes_anuais.csv": "8875a0bddb6a5a94acb504ceda9be922abb12731102bebbb8fa2e21f901483aa",
+    "qualidade_evidencia.csv": "2be09fa267aeab050f1aea5f8b6d5ad9dd133ff0be24e0370be3b6c51a5ec12e"
+  }
+}

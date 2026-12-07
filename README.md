@@ -8,7 +8,8 @@
 
 ## Acesso rápido
 
-- [Abrir o Panorama territorial no Power BI](https://app.powerbi.com/groups/me/reports/b4209963-bfbe-4e28-901d-c3d5c8556703/79dea761c6cc1ee37983?experience=power-bi) (requer login e permissão de acesso)
+- [Abrir o Panorama territorial no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTY1ZTczYmYtMmQxZi00Njc0LTk4NWEtMmRkNmQ0OTQ5OGE3IiwidCI6IjFiYTk1NTkzLTIzZDctNGJhYS1hMWQ2LTNjNWMwMDZlMWQ4NSJ9) (sem login)
+- [Abrir a Consulta Jurisprudencial por município](https://app.powerbi.com/view?r=eyJrIjoiZTY1ZTczYmYtMmQxZi00Njc0LTk4NWEtMmRkNmQ0OTQ5OGE3IiwidCI6IjFiYTk1NTkzLTIzZDctNGJhYS1hMWQ2LTNjNWMwMDZlMWQ4NSJ9&pageName=88b645ef42051eb8f343) (sem login)
 - [Executar a versão versionada do GitHub no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Ler o notebook no GitHub](notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Consultar as fontes, o grão e as regras de divulgação](docs/dados.md)
@@ -69,4 +70,4 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O relatório completo no Power BI tem acesso restrito a usuários autorizados.
+O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login e permite consultar os acórdãos por município, com acesso ao inteiro teor no portal do TJSE.

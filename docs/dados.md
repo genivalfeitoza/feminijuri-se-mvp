@@ -4,13 +4,15 @@ Fonte de origem: [jurisprudência do Tribunal de Justiça de Sergipe](https://ww
 
 ## Arquivos
 
+[Explore a pasta no GitHub](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data). Os links dos arquivos apontam para a revisão que o notebook usa.
+
 | Arquivo | Grão público | Linhas | Total de acórdãos |
 |---|---|---:|---:|
-| [publicacoes_anuais.csv](../data/publicacoes_anuais.csv) | Ano da publicação × modalidade preliminar | 14 | 315 |
-| [distribuicao_territorial.csv](../data/distribuicao_territorial.csv) | Município divulgado ou faixa territorial agregada | 20 | 315 |
-| [qualidade_evidencia.csv](../data/qualidade_evidencia.csv) | Classe da evidência territorial | 11 | 315 |
+| [publicacoes_anuais.csv](https://raw.githubusercontent.com/genivalfeitoza/feminijuri-se-mvp/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data/publicacoes_anuais.csv) | Ano da publicação × modalidade preliminar | 14 | 315 |
+| [distribuicao_territorial.csv](https://raw.githubusercontent.com/genivalfeitoza/feminijuri-se-mvp/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data/distribuicao_territorial.csv) | Município divulgado ou faixa territorial agregada | 20 | 315 |
+| [qualidade_evidencia.csv](https://raw.githubusercontent.com/genivalfeitoza/feminijuri-se-mvp/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data/qualidade_evidencia.csv) | Classe da evidência territorial | 11 | 315 |
 
-Os CSVs usam UTF‑8 e vírgula como separador. Cada tabela é uma visão do mesmo conjunto. O notebook verifica o [manifesto SHA‑256](../data/manifesto.json) antes da análise.
+Os CSVs usam UTF‑8 e vírgula como separador. Cada tabela é uma visão do mesmo conjunto. O notebook verifica o [manifesto SHA‑256](https://raw.githubusercontent.com/genivalfeitoza/feminijuri-se-mvp/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data/manifesto.json) antes da análise.
 
 ## Regras da edição pública
 

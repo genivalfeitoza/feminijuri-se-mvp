@@ -20,6 +20,6 @@ Os CSVs usam UTF‑8 e vírgula como separador. Cada tabela é uma visão do mes
 - Os três acórdãos sem atribuição municipal sergipana são preservados em uma faixa própria. A consolidação registrou dois sem identificação e um fora de Sergipe.
 - As tabelas não disponibilizam relações entre município e caso, desagregação municipal por modalidade, datas individuais, identificadores ou links de julgados.
 - A unidade de contagem é o acórdão. A publicação pode ocorrer em data distinta da do fato, e a procedência judicial pode ser evidência indireta de localização. As modalidades são classificações preliminares da pesquisa.
-- Os números históricos de aproximadamente 398 mil registros e 186 mil no recorte temporal contextualizam o projeto. A análise pública é reproduzível sobre os 315 acórdãos representados nas tabelas agregadas. Os registros dos estágios anteriores permanecem fora da edição pública.
+- A auditoria de origem registra **398.156 julgados lidos** e **183.560 publicações** no recorte de 2020 a 2026. A análise pública é reproduzível sobre os 315 acórdãos representados nas tabelas agregadas. A [proveniência](proveniencia.md) descreve a seleção, o piloto e a conferência documental pendente. O [extrato público dos relatórios](evidencias_auditoria.json) traz as contagens de origem.
 
 Os agregados são disponibilizados para esta entrega acadêmica. A documentação não atribui licença de redistribuição ao acervo ou aos documentos judiciais de origem.

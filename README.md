@@ -57,8 +57,8 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 
 ## Reprodução
 
-1. Abra o notebook no Colab e execute todas as células em ordem.
-2. O código lê os três CSVs agregados diretamente dos endereços *raw* deste repositório e confere seus hashes. Não é necessário obter arquivos locais ou usar credenciais.
+1. Abra o notebook no Colab, conecte o ambiente de Python e escolha **Ambiente de execução → Executar tudo**.
+2. O código lê os três CSVs da [revisão usada na análise](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data), confere cada SHA-256 e exibe os dados. A seção 5.6 recalcula os indicadores da conclusão. Os [links diretos para os arquivos](docs/dados.md#arquivos) permitem conferi-los pelo navegador.
 3. Confira as versões no início do notebook. As versões de referência do teste são Python 3.12, pandas 2.2.3 e Matplotlib 3.10.8. As dependências estão em [requirements.txt](requirements.txt).
 4. Leia as interpretações após as figuras, as decisões de pré-processamento, a declaração de uso de IA e o checklist no próprio notebook.
 

@@ -13,6 +13,7 @@
 - [Executar a versão versionada do GitHub no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Ler o notebook no GitHub](notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Consultar as fontes, o grão e as regras de divulgação](docs/dados.md)
+- [Ver a proveniência, o extrato de auditoria e o alcance da verificação](docs/proveniencia.md)
 
 ## Projeto e resultados
 
@@ -33,13 +34,15 @@ No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju,
 
 | Etapa | Volume | Critério |
 |---|---:|---|
-| Acervo inicial do TJSE | Cerca de 398 mil registros | Ponto de partida da coleta de jurisprudência. |
-| Recorte temporal | Cerca de 186 mil registros | Publicações de janeiro de 2020 a agosto de 2026. |
+| Acervo inicial do TJSE | 398.156 registros | Total lido na auditoria da base de origem. |
+| Recorte temporal da auditoria | 183.560 publicações | Total do recorte de 2020 a 2026 registrado na auditoria. O MVP analisa publicações de janeiro de 2020 a agosto de 2026. |
 | Triagem temática | 4.335 candidatos | Busca por termos, referências penais e indícios de possível relação com feminicídio. |
-| Corpus analisado | 4.315 acórdãos | Conjunto submetido à leitura e à classificação do projeto. |
+| Corpus analisado | 4.315 acórdãos | Corpus registrado após a exclusão dos 20 documentos do piloto. |
 | Recorte do MVP | 315 acórdãos | Casos classificados preliminarmente como consumados ou tentados, em 314 processos de segunda instância. |
 
 A etapa final de revisão humana abrangeu 131 acórdãos e registrou 129 atribuições e dois casos sem identificação. Com as 183 atribuições preservadas das etapas anteriores, o recorte chegou a 312 atribuições em 54 municípios sergipanos. Dois acórdãos ficaram sem município identificado e um indicava fato fora de Sergipe. A integridade dos 315 documentos foi conferida por SHA-256. Uma atribuição apoiada em procedência judicial permanece indireta, pois a origem do processo, por si só, não confirma o local do fato.
+
+Os 4.313 arquivos TXT são uma contagem histórica do inventário de preparação. A correspondência com o corpus de 4.315 acórdãos ainda depende de conferência por identificador. [Proveniência e evidências do funil](docs/proveniencia.md).
 
 O notebook documenta o funil, as variáveis e os limites da análise. Os agregados públicos permitem reproduzir os gráficos. O material de origem para refazer a triagem e a revisão individual permanece restrito. [Fonte, granularidade e regras de divulgação](docs/dados.md).
 

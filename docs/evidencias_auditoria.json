@@ -1,0 +1,51 @@
+{
+  "projeto": "FeminiJúri-SE",
+  "escopo": "Extrato público de contagens registradas em relatórios de trabalho. Os campos de caminho local, identificadores e URLs individuais foram omitidos.",
+  "auditoria_da_base": {
+    "documento_origem": "relatorio_auditoria.json",
+    "gerado_utc": "2026-11-17T01:54:33.373833+00:00",
+    "arquivo_de_origem": "TJSE_398156_julgados.csv.gz",
+    "data_de_referencia": "publicação",
+    "contagens": {
+      "total_lido": 398156,
+      "recorte_2020_2026": 183560,
+      "candidatos_uniao": 4335,
+      "novos_candidatos": 471
+    },
+    "recorte_por_ano": {
+      "2020": 25084,
+      "2021": 27009,
+      "2022": 28020,
+      "2023": 27751,
+      "2024": 27941,
+      "2025": 29381,
+      "2026": 18374
+    },
+    "candidatos_da_triagem_original_localizados": 3864,
+    "indicadores_da_triagem": {
+      "mencao_homicidio": 3828,
+      "referencia_artigo_penal": 268,
+      "indicios_contextuais": 32,
+      "mencao_feminicidio": 207
+    }
+  },
+  "inventario_da_triagem": {
+    "documento_origem": "relatorio_inventario_fase2.json",
+    "gerado_utc": "2026-11-17T02:03:26.142147+00:00",
+    "arquivo_de_candidatos": "candidatos_ampliados_2020_2026.csv",
+    "candidatos_ids_unicos": 4335,
+    "documentos_encontrados": 4335,
+    "ids_nao_encontrados": 0,
+    "documentos_com_dominio_tjse": 4335,
+    "candidatos_por_ano": {
+      "2020": 685,
+      "2021": 628,
+      "2022": 679,
+      "2023": 564,
+      "2024": 588,
+      "2025": 700,
+      "2026": 491
+    },
+    "processos_distintos_com_numero": 4323
+  }
+}

@@ -10,7 +10,7 @@
 
 - [Abrir o Panorama territorial no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTY1ZTczYmYtMmQxZi00Njc0LTk4NWEtMmRkNmQ0OTQ5OGE3IiwidCI6IjFiYTk1NTkzLTIzZDctNGJhYS1hMWQ2LTNjNWMwMDZlMWQ4NSJ9) (sem login)
 - [Abrir a Consulta Jurisprudencial por município](https://app.powerbi.com/view?r=eyJrIjoiZTY1ZTczYmYtMmQxZi00Njc0LTk4NWEtMmRkNmQ0OTQ5OGE3IiwidCI6IjFiYTk1NTkzLTIzZDctNGJhYS1hMWQ2LTNjNWMwMDZlMWQ4NSJ9&pageName=88b645ef42051eb8f343) (sem login)
-- [Executar a versão versionada do GitHub no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb)
+- [Executar o notebook do GitHub no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Ler o notebook no GitHub](notebooks/FeminiJuri_SE_MVP.ipynb)
 - [Consultar as fontes, o grão e as regras de divulgação](docs/dados.md)
 - [Ver a proveniência, o extrato de auditoria e o alcance da verificação](docs/proveniencia.md)
@@ -30,11 +30,11 @@ O FeminiJúri-SE organiza publicações judiciais do TJSE relacionadas a feminic
 
 No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju, Nossa Senhora do Socorro e Itabaiana somam 132 acórdãos atribuídos, ou 42,31% dos 312 com município sergipano atribuído. A unidade de contagem é o **acórdão**, o ano é o registrado no campo de publicação da base e a atribuição municipal pode se apoiar em evidência indireta. Esses resultados descrevem o conjunto selecionado de publicações.
 
-A [seção 6 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) reúne os enunciados de H1 a H5, as evidências, os resultados e as perguntas para reflexão. A predominância das tentativas se mantém nos dois recortes acumulados. A inclusão de janeiro a agosto de 2026 eleva a proporção de 58,61% para 60,00%, uma diferença de 1,39 ponto percentual. Em 2021 houve empate, com 19 acórdãos de cada modalidade.
+A [seção 6 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) retoma as cinco perguntas de pesquisa. Nos anos completos, as tentativas superaram as consumações em cinco dos seis anos. Em 2021 houve empate (19 a 19). A predominância no total, de 189 contra 126, não depende de um único ano. A inclusão de janeiro a agosto de 2026 elevou a proporção acumulada de tentativas de 58,61% para 60%.
 
-### H5 · Acórdãos e população
+### Acórdãos e população
 
-A [seção 5.7 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) compara as atribuições acumuladas de janeiro de 2020 a agosto de 2026 com a [população estimada pelo IBGE em 1º de julho de 2026](https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/estimativa_dou_2026.pdf#page=41). São 18 municípios com pelo menos cinco atribuições, dos quais 12 superam a referência estadual.
+A [seção 5.7 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) compara as atribuições acumuladas de janeiro de 2020 a agosto de 2026 com a [população estimada pelo IBGE em 1º de julho de 2026](https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/estimativa_dou_2026.pdf#page=41). A comparação individual inclui 18 municípios com cinco ou mais atribuições. Doze deles ficam acima da referência estadual.
 
 | Unidade | Acórdãos atribuídos | População | Acórdãos por 100 mil habitantes |
 |---|---:|---:|---:|
@@ -44,7 +44,7 @@ A [seção 5.7 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) compara as atribu
 | Três municípios reunidos | 132 | 938.980 | 14,06 |
 | Sergipe | 312 | 2.307.255 | 13,52 |
 
-Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A referência estadual inclui os 75 municípios. O indicador descreve acórdãos acumulados em relação a uma população fixa. Não estima incidência criminal anual.
+Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A referência estadual inclui os 75 municípios. O indicador mede acórdãos acumulados em relação a uma população fixa. Não é uma taxa anual e não estima a incidência criminal.
 
 ## Como a base foi construída
 
@@ -78,10 +78,10 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 
 ## Reprodução
 
-1. Abra o notebook no Colab, conecte o ambiente de Python e escolha **Ambiente de execução → Executar tudo**.
-2. O código lê os três CSVs da [revisão usada na análise](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data), confere cada SHA-256 e exibe os dados. As seções 5.6 e 5.7 conferem 27 indicadores de H1 a H5. As 75 estimativas do IBGE estão incorporadas ao notebook. Os [links diretos para os arquivos](docs/dados.md#arquivos) permitem conferi-los pelo navegador.
-3. Confira as versões no início do notebook. As versões de referência do teste são Python 3.12, pandas 2.2.3 e Matplotlib 3.10.8. As dependências estão em [requirements.txt](requirements.txt).
-4. Leia as interpretações após as figuras, as decisões de pré-processamento, a declaração de uso de IA e o checklist no próprio notebook.
+1. Abra o [notebook no Colab](https://colab.research.google.com/github/genivalfeitoza/feminijuri-se-mvp/blob/main/notebooks/FeminiJuri_SE_MVP.ipynb), conecte o ambiente de Python e escolha **Ambiente de execução → Executar tudo**.
+2. O código lê os três CSVs da [revisão usada na análise](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data), confere cada SHA-256 e exibe os dados. As seções 5.6 e 5.7 conferem 27 indicadores de H1 a H5. As 75 estimativas do IBGE e a malha dos municípios estão incorporadas ao notebook. Os [links diretos para os arquivos](docs/dados.md#arquivos) permitem conferi-los pelo navegador.
+3. Confira as versões no início do notebook. Na revisão local foram usados Python 3.12.16, pandas 2.2.3 e Matplotlib 3.10.8. As dependências estão em [requirements.txt](requirements.txt).
+4. Confira as 16 células de código, as interpretações após as figuras, a declaração de uso de IA e o checklist no notebook.
 
 ## Estrutura
 
@@ -91,4 +91,4 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. Os indicadores abrangem os 315 acórdãos. A consulta individual oferece 303 referências ao TJSE, sujeitas às condições de acesso do Tribunal. Para ver a lista completa de referências disponíveis, limpe o filtro de município.
+O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. Os indicadores abrangem os 315 acórdãos. A consulta individual oferece 303 referências ao TJSE, sujeitas às condições de acesso do Tribunal. Limpe o filtro de município para consultar a lista disponível.

@@ -1,6 +1,6 @@
 # Dados públicos do FeminiJúri-SE
 
-Fonte de origem: [jurisprudência do Tribunal de Justiça de Sergipe](https://www.tjse.jus.br/tjnet/jurisprudencia/). O congelamento da consolidação F139–F142 é de **5 de dezembro de 2026**. A janela é definida pela publicação do acórdão, de 2020 até agosto de 2026.
+Fonte de origem: [jurisprudência do Tribunal de Justiça de Sergipe](https://www.tjse.jus.br/portal/consultas/jurisprudencia/judicial). O congelamento da consolidação F139–F142 é de **5 de dezembro de 2026**. A janela é definida pela publicação do acórdão, de 2020 até agosto de 2026.
 
 ## Arquivos
 
@@ -25,3 +25,9 @@ Os CSVs usam UTF‑8 e vírgula como separador. Cada tabela é uma visão do mes
 O painel público oferece consulta complementar, com totais por município e referências para acesso aos julgados no portal oficial. A ferramenta de jurisprudência do Tribunal observa as limitações dos feitos em segredo de justiça. [Regimento Interno do TJSE, art. 245](https://www.tjse.jus.br/portal/arquivos/documentos/publicacoes/legislacao/tjse/novo_regimento_interno_tjse.pdf?v=29092025#page=111) · [Resolução CNJ nº 121/2010](https://atos.cnj.jus.br/atos/detalhar/atos-normativos?documento=92)
 
 Os agregados são disponibilizados para esta entrega acadêmica. A documentação não atribui licença de redistribuição ao acervo ou aos documentos judiciais de origem.
+
+## População e cálculo da H5
+
+A seção 5.7 do [notebook](../notebooks/FeminiJuri_SE_MVP.ipynb) contém a transcrição das 75 populações municipais do [IBGE, referência de 1º de julho de 2026](https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/estimativa_dou_2026.pdf#page=41). A chave é o nome do município e a unidade é a pessoa residente. O código verifica unicidade, preenchimento, positividade e igualdade com a [população de Sergipe](https://www.ibge.gov.br/cidades-e-estados/se/) de 2.307.255 pessoas.
+
+O cruzamento um a um usa os 18 municípios nomeados no CSV. O numerador estadual preserva 242 atribuições nesses municípios e 70 nos demais municípios representados. Os três acórdãos sem atribuição sergipana são excluídos do numerador. O denominador estadual inclui os 75 municípios, mesmo os 21 sem atribuições. O cálculo por 100 mil usa a razão dos totais acumulados e a população fixa de referência.

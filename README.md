@@ -2,9 +2,9 @@
 
 **MVP de Análise de Dados e Boas Práticas · PUC-Rio**  
 **Autor** Genival Francisco da Silva Feitoza  
-**Fonte** Tribunal de Justiça de Sergipe  
+**Fontes** Tribunal de Justiça de Sergipe e IBGE  
 **Período** Publicações de 2020 a agosto de 2026  
-**Versão dos dados** Consolidação F139–F142 de 05/12/2026
+**Versão dos dados judiciais** Consolidação F139–F142 de 05/12/2026
 
 ## Acesso rápido
 
@@ -30,6 +30,20 @@ O FeminiJúri-SE organiza publicações judiciais do TJSE relacionadas a feminic
 
 No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju, Nossa Senhora do Socorro e Itabaiana somam 132 acórdãos atribuídos, ou 42,31% dos 312 com município sergipano atribuído. A unidade de contagem é o **acórdão**, o ano é o de publicação e a atribuição municipal pode se apoiar em evidência indireta. Esses resultados descrevem o conjunto selecionado de publicações.
 
+### H5 · Acórdãos e população
+
+A [seção 5.7 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) compara as atribuições acumuladas de janeiro de 2020 a agosto de 2026 com a [população estimada pelo IBGE em 1º de julho de 2026](https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/estimativa_dou_2026.pdf#page=41). São 18 municípios com pelo menos cinco atribuições, dos quais 12 superam a referência estadual.
+
+| Unidade | Acórdãos atribuídos | População | Acórdãos por 100 mil habitantes |
+|---|---:|---:|---:|
+| Aracaju | 74 | 623.328 | 11,87 |
+| Nossa Senhora do Socorro | 45 | 205.611 | 21,89 |
+| Itabaiana | 13 | 110.041 | 11,81 |
+| Três municípios reunidos | 132 | 938.980 | 14,06 |
+| Sergipe | 312 | 2.307.255 | 13,52 |
+
+Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A referência estadual inclui os 75 municípios. O indicador descreve acórdãos acumulados em relação a uma população fixa. Não estima incidência criminal anual.
+
 ## Como a base foi construída
 
 | Etapa | Volume | Critério |
@@ -41,6 +55,8 @@ No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju,
 | Recorte do MVP | 315 acórdãos | Casos classificados preliminarmente como consumados ou tentados, em 314 processos de segunda instância. |
 
 A etapa final de revisão humana abrangeu 131 acórdãos e registrou 129 atribuições e dois casos sem identificação. Com as 183 atribuições preservadas das etapas anteriores, o recorte chegou a 312 atribuições em 54 municípios sergipanos. Dois acórdãos ficaram sem município identificado e um indicava fato fora de Sergipe. A integridade dos 315 documentos foi conferida por SHA-256. Uma atribuição apoiada em procedência judicial permanece indireta, pois a origem do processo, por si só, não confirma o local do fato.
+
+A série anual mantém o ano registrado pela fonte. A validação das datas individuais de publicação permanece parcial. O detalhamento está na [nota de proveniência](docs/proveniencia.md).
 
 Os 4.313 arquivos TXT são uma contagem histórica do inventário de preparação. A correspondência com o corpus de 4.315 acórdãos ainda depende de conferência por identificador. [Proveniência e evidências do funil](docs/proveniencia.md).
 
@@ -61,7 +77,7 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 ## Reprodução
 
 1. Abra o notebook no Colab, conecte o ambiente de Python e escolha **Ambiente de execução → Executar tudo**.
-2. O código lê os três CSVs da [revisão usada na análise](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data), confere cada SHA-256 e exibe os dados. A seção 5.6 recalcula os indicadores da conclusão. Os [links diretos para os arquivos](docs/dados.md#arquivos) permitem conferi-los pelo navegador.
+2. O código lê os três CSVs da [revisão usada na análise](https://github.com/genivalfeitoza/feminijuri-se-mvp/tree/193e1cd4cd5bdbabe34bf3870ef243a9e97b618a/data), confere cada SHA-256 e exibe os dados. As seções 5.6 e 5.7 conferem 27 indicadores de H1 a H5. As 75 estimativas do IBGE estão incorporadas ao notebook. Os [links diretos para os arquivos](docs/dados.md#arquivos) permitem conferi-los pelo navegador.
 3. Confira as versões no início do notebook. As versões de referência do teste são Python 3.12, pandas 2.2.3 e Matplotlib 3.10.8. As dependências estão em [requirements.txt](requirements.txt).
 4. Leia as interpretações após as figuras, as decisões de pré-processamento, a declaração de uso de IA e o checklist no próprio notebook.
 
@@ -73,4 +89,4 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login e permite consultar os acórdãos por município, com acesso ao inteiro teor no portal do TJSE.
+O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. A consulta remete ao TJSE, onde se aplicam as restrições de acesso de cada processo.

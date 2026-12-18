@@ -28,7 +28,9 @@ O FeminiJúri-SE organiza publicações judiciais do TJSE relacionadas a feminic
 | Acórdãos com município sergipano atribuído | 312 (99,05%) |
 | Municípios representados | 54 de 75 |
 
-No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju, Nossa Senhora do Socorro e Itabaiana somam 132 acórdãos atribuídos, ou 42,31% dos 312 com município sergipano atribuído. A unidade de contagem é o **acórdão**, o ano é o de publicação e a atribuição municipal pode se apoiar em evidência indireta. Esses resultados descrevem o conjunto selecionado de publicações.
+No recorte, 2025 teve 64 publicações e 2026 registrou 42 até agosto. Aracaju, Nossa Senhora do Socorro e Itabaiana somam 132 acórdãos atribuídos, ou 42,31% dos 312 com município sergipano atribuído. A unidade de contagem é o **acórdão**, o ano é o registrado no campo de publicação da base e a atribuição municipal pode se apoiar em evidência indireta. Esses resultados descrevem o conjunto selecionado de publicações.
+
+A [seção 6 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) reúne os enunciados de H1 a H5, as evidências, os resultados e as perguntas para reflexão. A predominância das tentativas se mantém nos dois recortes acumulados. A inclusão de janeiro a agosto de 2026 eleva a proporção de 58,61% para 60,00%, uma diferença de 1,39 ponto percentual. Em 2021 houve empate, com 19 acórdãos de cada modalidade.
 
 ### H5 · Acórdãos e população
 
@@ -70,7 +72,7 @@ O notebook documenta o funil, as variáveis e os limites da análise. Os agregad
 | De 10/03/2015 a 09/10/2024 | A Lei nº 13.104/2015 tornou o feminicídio **qualificadora do homicídio**, com pena de reclusão de 12 a 30 anos para o homicídio qualificado. |
 | Desde 10/10/2024 | A Lei nº 14.994/2024 prevê o feminicídio como **crime autônomo** no art. 121-A do Código Penal, punido com reclusão de 20 a 40 anos. O tipo exige razões da condição de mulher, caracterizadas por violência doméstica e familiar ou por menosprezo ou discriminação à condição de mulher. |
 
-A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agravante genérica atua na segunda fase da dosimetria quando a mesma circunstância não integra nem qualifica o crime. A lei penal mais gravosa não retroage. O regime jurídico considera a data do fato, enquanto as séries do projeto usam a data de publicação do acórdão. A seção 2.3 do [notebook](notebooks/FeminiJuri_SE_MVP.ipynb) explica também a consumação, a tentativa, a lesão corporal, a desistência voluntária e o arrependimento eficaz.
+A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agravante genérica atua na segunda fase da dosimetria quando a mesma circunstância não integra nem qualifica o crime. A lei penal mais gravosa não retroage. O regime jurídico considera a data do fato, enquanto as séries do projeto usam o ano registrado no campo de publicação da base. A seção 2.3 do [notebook](notebooks/FeminiJuri_SE_MVP.ipynb) explica também a consumação, a tentativa, a lesão corporal, a desistência voluntária e o arrependimento eficaz.
 
 **Legislação oficial** · [Código Penal](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) · [Lei Maria da Penha](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm) · [Lei nº 13.104/2015](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13104.htm) · [Lei nº 14.994/2024](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm) · [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)
 

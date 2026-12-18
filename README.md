@@ -58,7 +58,7 @@ A etapa final de revisão humana abrangeu 131 acórdãos e registrou 129 atribui
 
 A série anual mantém o ano registrado pela fonte. A validação das datas individuais de publicação permanece parcial. O detalhamento está na [nota de proveniência](docs/proveniencia.md).
 
-Os 4.313 arquivos TXT são uma contagem histórica do inventário de preparação. A correspondência com o corpus de 4.315 acórdãos ainda depende de conferência por identificador. [Proveniência e evidências do funil](docs/proveniencia.md).
+A conferência de 18/12/2026 identificou 4.313 arquivos TXT distintos e não vazios para os 4.315 acórdãos do corpus. As duas ausências estão fora do recorte final. Todos os 315 acórdãos do MVP têm arquivo correspondente no inventário. [Proveniência e evidências do funil](docs/proveniencia.md).
 
 O notebook documenta o funil, as variáveis e os limites da análise. Os agregados públicos permitem reproduzir os gráficos. O material de origem para refazer a triagem e a revisão individual permanece restrito. [Fonte, granularidade e regras de divulgação](docs/dados.md).
 
@@ -89,4 +89,4 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. A consulta remete ao TJSE, onde se aplicam as restrições de acesso de cada processo.
+O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. Os indicadores abrangem os 315 acórdãos. A consulta individual oferece 303 referências ao TJSE, sujeitas às condições de acesso do Tribunal. Para ver a lista completa de referências disponíveis, limpe o filtro de município.

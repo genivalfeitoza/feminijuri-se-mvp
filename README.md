@@ -44,7 +44,7 @@ A [seção 5.7 do notebook](notebooks/FeminiJuri_SE_MVP.ipynb) compara as atribu
 | Três municípios reunidos | 132 | 938.980 | 14,06 |
 | Sergipe | 312 | 2.307.255 | 13,52 |
 
-Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A referência estadual inclui os 75 municípios. O indicador mede acórdãos acumulados em relação a uma população fixa. Não é uma taxa anual e não estima a incidência criminal.
+Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A referência estadual inclui os 75 municípios. O corte de cinco mantém 18 dos 75 municípios (24%) e 242 das 312 atribuições (77,56%). O indicador mede acórdãos acumulados em relação a uma população fixa. Não é uma taxa anual e não estima a incidência criminal.
 
 ## Como a base foi construída
 
@@ -91,4 +91,4 @@ A qualificadora estabelece a faixa de pena da forma qualificada do delito. A agr
 | [data/](data/) | Séries anuais, distribuição territorial, classes da evidência e hashes |
 | [docs/](docs/) | Proveniência, granularidade e limites da publicação |
 
-O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. O painel público no Power BI abre sem login. Os indicadores abrangem os 315 acórdãos. A consulta individual oferece 303 referências ao TJSE, sujeitas às condições de acesso do Tribunal. Limpe o filtro de município para consultar a lista disponível.
+O repositório público contém tabelas agregadas e reúne as contagens municipais inferiores a cinco em um grupo. **Leitura dos mapas.** Sem filtros, o cinza do notebook reúne os municípios verdes (1 a 4 atribuições) e cinza (nenhuma) dos mapas de contagem do Power BI. O azul corresponde a cinco ou mais. No mapa por habitante, o cinza indica menos de cinco atribuições. O painel abre sem login. Os indicadores abrangem os 315 acórdãos. A consulta individual oferece 303 referências ao TJSE, sujeitas às condições de acesso do Tribunal. Se a consulta abrir vazia, passe o cursor sobre Município e clique na borracha para limpar a seleção.

@@ -55,7 +55,16 @@ A última coluna é um subconjunto dos TXT correspondentes. A cobertura do recor
 
 ## Datas e comparação populacional
 
-A unidade temporal das tabelas é o ano do campo de publicação da base de origem. A conferência dirigida dos 38 registros sinalizados no controle interno na [consulta processual do TJSE](https://www.tjse.jus.br/portal/consultas/nova-consulta-processual) permitiu associar 26 acórdãos a movimentos de disponibilização. Para esses 26, a data registrada na base fica de 9 a 56 dias após a disponibilização. Foram localizados 18 acórdãos em 16 edições do [Diário da Justiça de Sergipe](https://www.tjse.jus.br/diario/internet/pesquisar.wsp). Nos outros oito, o andamento do TJSE vincula a disponibilização ao acórdão e a conferência independente no [DJEN](https://comunica.pje.jus.br/consulta) permanece pendente. Em um caso, a disponibilização e a data da base pertencem a anos distintos. Os outros 12 não tiveram a data verificada no andamento público. Essa seleção dirigida não estima a frequência de divergências entre os 315 acórdãos.
+A série usa o ano registrado no campo de publicação da base de origem. A [consulta processual do TJSE](https://www.tjse.jus.br/portal/consultas/nova-consulta-processual) permitiu relacionar 26 dos 38 acórdãos sinalizados a movimentos de disponibilização. A data da base ficou entre 9 e 56 dias depois da disponibilização nesses 26 casos. Em um deles, as datas pertencem a anos distintos. A seleção foi dirigida a divergências e não permite estimar a frequência de problemas no conjunto dos 315 acórdãos.
+
+| Fonte de conferência | Acórdãos | Evidência |
+|---|---:|---|
+| [Diário da Justiça de Sergipe](https://www.tjse.jus.br/diario/internet/pesquisar.wsp) | 18 | Acórdãos localizados em 16 edições estaduais. |
+| [Diário de Justiça Eletrônico Nacional](https://comunica.pje.jus.br/consulta) | 8 | Um vínculo ativo por acórdão, com a mesma data de disponibilização do andamento do TJSE. |
+| Consulta restrita | 12 | A conferência pública das datas foi interrompida. |
+| **Total** | **38** | **26 acórdãos localizados nos diários e 12 sem verificação pública da data.** |
+
+**Como a consulta ao DJEN foi conferida.** Em 18/12/2026, a pesquisa pelo número único dos oito processos retornou nove comunicações. A conferência exigiu coincidência do tribunal, processo, meio, data de disponibilização e número do acórdão indicado no texto, com situação ativa. Uma comunicação adicional ocorreu em outro dia e não continha o número do acórdão pesquisado. O resumo da execução registrou oito correspondências e nenhuma data explícita de publicação. Os identificadores, os textos judiciais e o arquivo individual de conferência permanecem fora do repositório público.
 
 Julgamento, envio ao diário, disponibilização e publicação são eventos diferentes. O [art. 4º, § 3º, da Lei 11.419/2006](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419.htm) distingue a publicação da disponibilização. O [TJSE passou a publicar atos judiciais no DJEN em 06/09/2024](https://agencia.tjse.jus.br/noticias/item/15196-a-partir-de-hoje-06-09-os-atos-processuais-do-tjse-serao-publicados-no-djen). A série preserva o ano do campo original. O controle não certifica datas individuais nem permite calcular prazos.
 

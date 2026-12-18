@@ -58,7 +58,7 @@ Os três municípios reúnem 42,31% das atribuições e 40,70% dos habitantes. A
 
 A etapa final de revisão humana abrangeu 131 acórdãos e registrou 129 atribuições e dois casos sem identificação. Com as 183 atribuições preservadas das etapas anteriores, o recorte chegou a 312 atribuições em 54 municípios sergipanos. Dois acórdãos ficaram sem município identificado e um indicava fato fora de Sergipe. A integridade dos 315 documentos foi conferida por SHA-256. Uma atribuição apoiada em procedência judicial permanece indireta, pois a origem do processo, por si só, não confirma o local do fato.
 
-A série anual mantém o ano registrado pela fonte. A validação das datas individuais de publicação permanece parcial. O detalhamento está na [nota de proveniência](docs/proveniencia.md).
+A série anual mantém o ano registrado pela fonte. Dos 38 registros sinalizados, 18 acórdãos foram localizados no diário estadual e oito tiveram a disponibilização confirmada no DJEN. Nos 12 com restrição de consulta, as datas permanecem sem verificação pública. A data de disponibilização é distinta da data de publicação. O detalhamento está na [nota de proveniência](docs/proveniencia.md).
 
 A conferência de 18/12/2026 identificou 4.313 arquivos TXT distintos e não vazios para os 4.315 acórdãos do corpus. As duas ausências estão fora do recorte final. Todos os 315 acórdãos do MVP têm arquivo correspondente no inventário. [Proveniência e evidências do funil](docs/proveniencia.md).
 
